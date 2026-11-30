@@ -13,8 +13,9 @@ This repository documents my progress in problem-solving, data structures, and a
 
 ## Repository Structure
 
-- implementations/ — Algorithm implementations and reference code.
-- solutions/ — Solutions to competitive programming problems from platforms such as Codeforces, CSES, and USACO Guide.
+- algorithms/ — Algorithm implementations and reference code.
+- data-structures/ — Reusable optimized data structure implementations.
+- problems/ — Solutions to competitive programming problems from platforms such as Codeforces, CSES, and USACO Guide.
 
 ## Language
 
